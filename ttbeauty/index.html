@@ -1,0 +1,1326 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="T&T Beauty by Isabel en Mallorca. Pestañas, cejas, lifting y uñas. Belleza que se siente.">
+  <meta property="og:title" content="T&T Beauty by Isabel">
+  <meta property="og:description" content="Pestañas, cejas, lifting y uñas en Mallorca. Belleza que se siente.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%230e0b09'/%3E%3Ccircle cx='32' cy='32' r='27' fill='none' stroke='%23c2a15c' stroke-width='2'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-size='20' fill='%23e3bda9'%3ET%26T%3C/text%3E%3C/svg%3E">
+  <title>T&amp;T Beauty by Isabel | Pestañas, cejas y uñas en Mallorca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Great+Vibes&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0e0b09;
+      --bg-2: #161110;
+      --panel: #1b1512;
+      --panel-2: #211916;
+      --cream: #f4ece2;
+      --cream-2: #eadfce;
+      --muted: #b9a58f;
+      --faint: #8d7a66;
+      --gold: #c2a15c;
+      --gold-2: #e5c98c;
+      --blush: #e3bda9;
+      --blush-2: #c98f76;
+      --line: rgba(194, 161, 92, .3);
+      --line-soft: rgba(227, 189, 169, .16);
+      --ink: #17110a;
+      --serif: "Cormorant Garamond", "Times New Roman", serif;
+      --script: "Great Vibes", "Snell Roundhand", cursive;
+      --sans: "Jost", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1180px;
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(900px 520px at 88% -8%, rgba(201, 143, 118, .18), transparent 62%),
+        radial-gradient(760px 480px at -12% 22%, rgba(194, 161, 92, .12), transparent 60%),
+        var(--bg);
+      color: var(--cream);
+      font-family: var(--sans);
+      font-weight: 300;
+      line-height: 1.6;
+      overflow-x: hidden;
+      overflow-anchor: none;
+      padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+    }
+    ::selection { background: rgba(194, 161, 92, .5); color: #fff8ee; }
+    a { color: inherit; }
+    button, input, select, textarea { font: inherit; }
+    button { cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--gold-2); outline-offset: 3px; }
+
+    .wrap { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--blush);
+      font-size: .78rem;
+      font-weight: 500;
+      letter-spacing: .34em;
+      text-transform: uppercase;
+    }
+    .script { font-family: var(--script); font-weight: 400; }
+    .rule {
+      display: flex; align-items: center; gap: 14px; margin: 26px 0;
+    }
+    .rule::before, .rule::after {
+      content: ""; height: 1px; flex: 1;
+      background: linear-gradient(to right, transparent, var(--gold), transparent);
+    }
+    .rule span {
+      width: 7px; height: 7px; flex: none; transform: rotate(45deg);
+      border: 1px solid var(--gold);
+    }
+
+    header {
+      position: sticky; top: 0; z-index: 50;
+      border-bottom: 1px solid rgba(194, 161, 92, .18);
+      background: rgba(14, 11, 9, .88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .nav {
+      min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 22px;
+    }
+    .brand {
+      display: inline-flex; align-items: baseline; gap: 12px; text-decoration: none; min-height: 44px;
+    }
+    .brand strong {
+      font-family: var(--serif); font-size: 2rem; line-height: 1; font-weight: 600; letter-spacing: .04em;
+    }
+    .brand strong em { color: var(--gold); font-style: normal; }
+    .brand small {
+      color: var(--muted); font-size: .68rem; font-weight: 500;
+      letter-spacing: .3em; text-transform: uppercase; white-space: nowrap;
+    }
+    .nav-links { display: flex; align-items: center; gap: 6px; }
+    .nav-links a {
+      display: inline-flex; align-items: center; min-height: 44px; padding: 0 13px;
+      color: var(--cream-2); text-decoration: none; font-size: .92rem; letter-spacing: .04em;
+    }
+    .nav-links a:hover { color: var(--blush); }
+    .nav-links .nav-cta {
+      margin-left: 8px; padding-inline: 20px; border: 1px solid var(--gold); border-radius: 999px;
+      color: var(--gold-2);
+    }
+    .nav-links .nav-cta:hover { background: var(--gold); color: var(--ink); }
+
+    .hero { position: relative; overflow: hidden; }
+    .hero::before, .hero::after {
+      content: ""; position: absolute; border-radius: 50%; pointer-events: none;
+      filter: blur(2px);
+    }
+    .hero::before {
+      width: 620px; height: 620px; right: -230px; top: -250px;
+      background: radial-gradient(circle, rgba(227, 189, 169, .2), rgba(227, 189, 169, 0) 68%);
+    }
+    .hero::after {
+      width: 520px; height: 520px; left: -260px; bottom: -300px;
+      background: radial-gradient(circle, rgba(194, 161, 92, .16), rgba(194, 161, 92, 0) 68%);
+    }
+    .hero-grid {
+      position: relative; z-index: 1;
+      display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(340px, .95fr);
+      align-items: center; gap: clamp(36px, 6vw, 84px);
+      padding: clamp(58px, 8vw, 104px) 0 clamp(54px, 7vw, 88px);
+    }
+    .hero h1 {
+      margin: 0; font-family: var(--serif); font-weight: 500;
+      font-size: clamp(4.2rem, 9vw, 8.6rem); line-height: .82; letter-spacing: -.035em;
+    }
+    .hero h1 .amp { color: var(--gold); font-style: italic; font-weight: 400; }
+    .hero .byline {
+      margin: 8px 0 0 .08em; color: var(--blush);
+      font-family: var(--script); font-size: clamp(2.5rem, 5vw, 4.3rem); line-height: 1;
+    }
+    .hero .claim {
+      max-width: 34rem; margin: 30px 0 0;
+      font-family: var(--serif); font-size: clamp(1.65rem, 3vw, 2.35rem);
+      line-height: 1.18; color: var(--cream);
+    }
+    .hero .claim em { color: var(--blush); }
+    .hero .lead { max-width: 35rem; margin: 18px 0 0; color: var(--muted); font-size: 1.06rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 52px; padding: 0 26px; border-radius: 999px;
+      border: 1px solid var(--gold); text-decoration: none;
+      font-size: .95rem; font-weight: 500; letter-spacing: .06em;
+      transition: transform .25s ease, background .25s ease, color .25s ease, border-color .25s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-gold { background: linear-gradient(135deg, var(--gold-2), var(--gold) 58%, #a98243); color: var(--ink); }
+    .btn-ghost { color: var(--cream); border-color: rgba(227, 189, 169, .45); background: rgba(255,255,255,.02); }
+    .btn-ghost:hover { border-color: var(--blush); color: var(--blush); }
+    .hero-meta {
+      display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 30px;
+      color: var(--muted); font-size: .92rem; letter-spacing: .05em;
+    }
+    .hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
+    .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--gold); flex: none; }
+
+    .emblem-wrap { display: grid; place-items: center; }
+    .emblem {
+      position: relative; width: min(470px, 88vw); aspect-ratio: 1;
+      display: grid; place-items: center; text-align: center;
+      border: 1px solid rgba(194, 161, 92, .55); border-radius: 50%;
+      background:
+        radial-gradient(circle at 50% 38%, rgba(227, 189, 169, .16), transparent 46%),
+        radial-gradient(circle, #211712 0%, #130e0b 68%, #0d0a08 100%);
+      box-shadow: 0 34px 90px rgba(0,0,0,.5), inset 0 0 0 10px rgba(14,11,9,.55), inset 0 0 0 11px rgba(194,161,92,.28);
+    }
+    .emblem::before {
+      content: ""; position: absolute; inset: 22px; border-radius: 50%;
+      border: 1px solid rgba(227, 189, 169, .22);
+    }
+    .emblem::after {
+      content: ""; position: absolute; inset: -18px; border-radius: 50%;
+      border: 1px dashed rgba(194, 161, 92, .28);
+      animation: slow-spin 46s linear infinite;
+    }
+    @keyframes slow-spin { to { transform: rotate(360deg); } }
+    .orbit {
+      position: absolute; inset: 4px; width: calc(100% - 8px); height: calc(100% - 8px);
+      animation: slow-spin 60s linear infinite reverse;
+    }
+    .orbit text {
+      fill: rgba(227, 189, 169, .72); font-family: var(--sans);
+      font-size: 12.5px; font-weight: 500; letter-spacing: 5px; text-transform: uppercase;
+    }
+    .emblem-inner { position: relative; z-index: 1; padding: 14% 13%; }
+    .emblem .lashes { width: min(210px, 44vw); margin: 0 auto 4px; display: block; }
+    .emblem .monogram {
+      font-family: var(--serif); font-size: clamp(4.6rem, 10vw, 7.4rem);
+      line-height: .9; font-weight: 600; letter-spacing: .02em;
+      background: linear-gradient(160deg, #f7e3b6 0%, var(--gold) 48%, #8f6d34 78%, var(--blush) 115%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .emblem .beauty {
+      margin-top: 8px; font-size: .82rem; font-weight: 500;
+      letter-spacing: .58em; text-indent: .58em; text-transform: uppercase; color: var(--cream-2);
+    }
+    .emblem .by-isabel {
+      margin-top: 2px; color: var(--blush);
+      font-family: var(--script); font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.1;
+    }
+    .emblem .tagline {
+      margin-top: 10px; color: var(--muted); font-size: .62rem;
+      letter-spacing: .24em; text-indent: .24em; text-transform: uppercase; white-space: nowrap;
+    }
+    .spark { position: absolute; color: var(--gold-2); font-size: 1.1rem; line-height: 1; }
+    .spark-a { top: 17%; left: 20%; }
+    .spark-b { right: 17%; bottom: 23%; font-size: .8rem; }
+
+    .marquee {
+      border-block: 1px solid rgba(194, 161, 92, .22);
+      background: rgba(22, 17, 16, .72); overflow: hidden;
+    }
+    .marquee-track {
+      display: flex; width: max-content; padding: 15px 0;
+      font-family: var(--serif); font-size: 1.25rem; font-style: italic; color: var(--cream-2);
+      animation: marquee 34s linear infinite;
+    }
+    .marquee-track span { padding-right: 18px; white-space: nowrap; }
+    .marquee-track b { color: var(--gold); font-weight: 400; padding-right: 18px; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+
+    section { padding: clamp(70px, 9vw, 118px) 0; }
+    .section-head { max-width: 760px; margin-bottom: clamp(36px, 5vw, 58px); }
+    .section-head.center { margin-inline: auto; text-align: center; }
+    h2 {
+      margin: 0; font-family: var(--serif); font-weight: 500;
+      font-size: clamp(2.7rem, 6vw, 4.9rem); line-height: .98; letter-spacing: -.02em;
+    }
+    h2 em { color: var(--blush); font-weight: 400; }
+    .section-head p { margin: 18px 0 0; color: var(--muted); font-size: 1.05rem; }
+
+    .services {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px;
+    }
+    .service-card {
+      position: relative; display: flex; flex-direction: column; min-height: 430px;
+      padding: 30px 26px 26px; overflow: hidden;
+      border: 1px solid var(--line-soft); border-radius: var(--radius);
+      background:
+        linear-gradient(165deg, rgba(227,189,169,.09), transparent 42%),
+        linear-gradient(180deg, var(--panel-2), var(--panel));
+    }
+    .service-card::after {
+      content: ""; position: absolute; width: 190px; height: 190px; right: -95px; top: -95px;
+      border: 1px solid rgba(194,161,92,.28); border-radius: 50%;
+      box-shadow: 0 0 0 22px rgba(194,161,92,.035), 0 0 0 46px rgba(227,189,169,.025);
+    }
+    .service-num {
+      color: rgba(227,189,169,.55); font-family: var(--serif); font-style: italic; font-size: 1.05rem;
+    }
+    .service-icon { width: 76px; height: 58px; margin: 28px 0 22px; color: var(--gold-2); }
+    .service-card h3 {
+      margin: 0; font-family: var(--serif); font-size: 2.15rem; font-weight: 500; line-height: 1;
+    }
+    .service-card .script-line {
+      margin: 4px 0 0; color: var(--blush); font-family: var(--script); font-size: 1.75rem; line-height: 1.15;
+    }
+    .service-card p { margin: 16px 0 24px; color: var(--muted); font-size: .98rem; }
+    .service-foot { margin-top: auto; }
+    .from { display: block; margin-bottom: 14px; color: var(--cream-2); font-size: .92rem; letter-spacing: .05em; }
+    .from strong { color: var(--gold-2); font-family: var(--serif); font-size: 1.45rem; font-weight: 600; }
+    .text-btn {
+      display: inline-flex; align-items: center; gap: 9px; min-height: 44px; padding: 0;
+      border: 0; background: none; color: var(--cream); font-weight: 500; letter-spacing: .04em;
+    }
+    .text-btn span { color: var(--gold); transition: transform .25s ease; }
+    .text-btn:hover { color: var(--blush); }
+    .text-btn:hover span { transform: translateX(4px); }
+
+    .prices-section {
+      background:
+        radial-gradient(760px 420px at 12% 0%, rgba(227,189,169,.5), transparent 60%),
+        linear-gradient(180deg, #f3e7da, #ead9c9);
+      color: #241a13;
+    }
+    .prices-section .eyebrow { color: #9a6a4f; }
+    .prices-section h2 em { color: #a96f52; }
+    .prices-section .section-head p { color: #6f5a4a; }
+    .price-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    .price-card {
+      padding: clamp(28px, 4vw, 42px);
+      border: 1px solid rgba(122, 88, 55, .28); border-radius: var(--radius);
+      background: rgba(255, 250, 243, .58);
+      box-shadow: 0 24px 60px rgba(86, 58, 35, .1);
+    }
+    .price-card.wide { grid-column: span 2; }
+    .price-title {
+      display: flex; align-items: baseline; gap: 18px; margin-bottom: 10px;
+    }
+    .price-title h3 {
+      margin: 0; color: #9a6a4f; font-family: var(--script);
+      font-size: clamp(2.5rem, 5vw, 3.5rem); font-weight: 400; line-height: 1;
+    }
+    .price-title::after {
+      content: ""; height: 1px; flex: 1; background: linear-gradient(to right, rgba(154,106,79,.55), transparent);
+    }
+    .price-list { margin: 0; padding: 0; list-style: none; }
+    .price-list li + li { border-top: 1px solid rgba(122,88,55,.12); }
+    .price-row {
+      display: flex; align-items: center; width: 100%; min-height: 56px; padding: 9px 2px;
+      border: 0; background: none; color: #2c2017; text-align: left;
+    }
+    .price-row:hover .price-name { color: #9a5f43; }
+    .price-name { font-size: 1.02rem; letter-spacing: .015em; transition: color .2s ease; }
+    .leader {
+      flex: 1; min-width: 24px; margin: 0 12px;
+      border-bottom: 1px dotted rgba(154,106,79,.55); transform: translateY(5px);
+    }
+    .price-pill {
+      min-width: 66px; padding: 5px 13px; border-radius: 999px; text-align: center;
+      background: #e8c3ae; color: #332116; font-weight: 600; font-size: .94rem; white-space: nowrap;
+    }
+    .price-note { margin: 18px 0 0; color: #77604e; font-size: .94rem; }
+    .nails-price { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 24px; }
+    .nails-price p { margin: 0; color: #6f5a4a; max-width: 42rem; }
+    .consult {
+      display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px;
+      border: 1px solid #9a6a4f; border-radius: 999px; background: none; color: #6f452e;
+      font-weight: 600; letter-spacing: .04em; white-space: nowrap;
+    }
+    .consult:hover { background: #332116; color: #f4ece2; border-color: #332116; }
+
+    .about-grid {
+      display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+      gap: clamp(40px, 7vw, 92px); align-items: center;
+    }
+    .portrait-card {
+      position: relative; min-height: 560px; overflow: hidden;
+      border: 1px solid var(--line); border-radius: 999px 999px var(--radius) var(--radius);
+      background:
+        radial-gradient(circle at 50% 24%, rgba(227,189,169,.34), transparent 34%),
+        radial-gradient(circle at 82% 78%, rgba(194,161,92,.22), transparent 38%),
+        linear-gradient(165deg, #2a1d17, #120d0b 72%);
+      display: grid; place-items: center; text-align: center; padding: 54px 34px;
+    }
+    .portrait-card::before {
+      content: ""; position: absolute; inset: 18px;
+      border: 1px solid rgba(227,189,169,.24); border-radius: inherit; pointer-events: none;
+    }
+    .portrait-card .initial {
+      font-family: var(--script); font-size: clamp(7rem, 14vw, 11rem); line-height: .85; color: var(--blush);
+      text-shadow: 0 18px 50px rgba(0,0,0,.45);
+    }
+    .portrait-card .isa-name {
+      margin-top: 18px; font-family: var(--serif); font-size: 2rem; letter-spacing: .14em; text-transform: uppercase;
+    }
+    .portrait-card .isa-role { color: var(--muted); letter-spacing: .24em; text-transform: uppercase; font-size: .72rem; }
+    .about-copy p { color: var(--muted); font-size: 1.06rem; }
+    .about-copy .big-line {
+      margin: 0 0 22px; color: var(--cream); font-family: var(--serif);
+      font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.2;
+    }
+    .values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 38px; border-block: 1px solid var(--line-soft); }
+    .value { padding: 24px 18px; text-align: center; }
+    .value + .value { border-left: 1px solid var(--line-soft); }
+    .value .mark { display: block; margin-bottom: 8px; color: var(--gold-2); font-size: 1.25rem; }
+    .value strong { display: block; font-family: var(--serif); font-size: 1.25rem; font-weight: 600; line-height: 1.2; }
+    .value span { color: var(--muted); font-size: .9rem; }
+    .ig-link {
+      display: inline-flex; align-items: center; gap: 10px; min-height: 48px; margin-top: 26px;
+      color: var(--blush); text-decoration: none; font-weight: 500; letter-spacing: .04em;
+    }
+    .ig-link:hover { color: var(--gold-2); }
+    .ig-icon { width: 21px; height: 21px; flex: none; }
+
+    .booking-section {
+      background:
+        radial-gradient(820px 500px at 92% 8%, rgba(227,189,169,.14), transparent 62%),
+        linear-gradient(180deg, var(--bg-2), var(--bg));
+      border-block: 1px solid rgba(194,161,92,.16);
+    }
+    .booking-grid {
+      display: grid; grid-template-columns: minmax(280px, .78fr) minmax(0, 1.22fr);
+      gap: clamp(38px, 6vw, 78px); align-items: start;
+    }
+    .booking-intro { position: sticky; top: 104px; }
+    .booking-intro p { color: var(--muted); font-size: 1.05rem; }
+    .demo-note {
+      margin-top: 28px; padding: 18px 20px;
+      border: 1px solid rgba(227,189,169,.28); border-radius: 16px;
+      background: rgba(227,189,169,.06); color: var(--cream-2); font-size: .95rem;
+    }
+    .demo-note strong { color: var(--blush); font-weight: 600; }
+    .booking-card {
+      padding: clamp(26px, 4vw, 42px);
+      border: 1px solid var(--line); border-radius: 26px;
+      background: linear-gradient(165deg, rgba(227,189,169,.08), transparent 38%), var(--panel);
+      box-shadow: 0 30px 80px rgba(0,0,0,.34);
+    }
+    .step { padding: 24px 0; border-top: 1px solid var(--line-soft); }
+    .step:first-child { padding-top: 0; border-top: 0; }
+    .step-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 16px; }
+    .step-head .num {
+      display: grid; place-items: center; width: 30px; height: 30px; flex: none;
+      border: 1px solid var(--gold); border-radius: 50%; color: var(--gold-2);
+      font-family: var(--serif); font-style: italic; transform: translateY(7px);
+    }
+    .step-head h3 { margin: 0; font-family: var(--serif); font-size: 1.65rem; font-weight: 600; }
+    .step-head p { margin: 0; color: var(--muted); font-size: .92rem; }
+    label.field-label { display: block; margin-bottom: 8px; color: var(--cream-2); font-weight: 500; letter-spacing: .03em; }
+    select, input[type="text"], input[type="tel"], textarea {
+      width: 100%; min-height: 54px; padding: 13px 16px;
+      border: 1px solid rgba(227,189,169,.3); border-radius: 14px;
+      background: #120e0c; color: var(--cream); outline: none;
+    }
+    textarea { min-height: 88px; resize: vertical; }
+    select:focus, input:focus, textarea:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(194,161,92,.16); }
+    ::placeholder { color: #7e6c5c; }
+    .selected-service {
+      display: flex; justify-content: space-between; gap: 18px; align-items: center;
+      margin-top: 14px; padding: 15px 17px; border-radius: 14px;
+      background: rgba(194,161,92,.1); border: 1px solid rgba(194,161,92,.24);
+    }
+    .selected-service small { display: block; color: var(--muted); letter-spacing: .12em; text-transform: uppercase; font-size: .68rem; }
+    .selected-service strong { font-family: var(--serif); font-size: 1.35rem; font-weight: 600; }
+    .selected-service .amount { color: var(--gold-2); font-family: var(--serif); font-size: 1.7rem; font-weight: 600; white-space: nowrap; }
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chip {
+      min-height: 48px; padding: 9px 16px; border-radius: 999px;
+      border: 1px solid rgba(227,189,169,.3); background: rgba(255,255,255,.02); color: var(--cream-2);
+      transition: background .2s ease, color .2s ease, border-color .2s ease;
+    }
+    .chip:hover:not(:disabled) { border-color: var(--blush); color: var(--blush); }
+    .chip[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: var(--ink); font-weight: 600; }
+    .chip:disabled { opacity: .34; cursor: not-allowed; text-decoration: line-through; }
+    .date-chip { min-width: 74px; border-radius: 16px; line-height: 1.15; }
+    .date-chip small { display: block; font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; opacity: .78; }
+    .date-chip strong { display: block; font-family: var(--serif); font-size: 1.45rem; line-height: 1.05; }
+    .date-chip span { display: block; font-size: .76rem; text-transform: capitalize; opacity: .82; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-grid .full { grid-column: 1 / -1; }
+    .summary {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; overflow: hidden;
+      margin: 4px 0 22px; border: 1px solid var(--line-soft); border-radius: 16px; background: var(--line-soft);
+    }
+    .summary div { padding: 15px 16px; background: #140f0d; min-width: 0; }
+    .summary small { display: block; color: var(--faint); font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; }
+    .summary strong { display: block; margin-top: 3px; font-family: var(--serif); font-size: 1.18rem; font-weight: 600; line-height: 1.2; overflow-wrap: anywhere; }
+    .error {
+      display: none; margin: 0 0 18px; padding: 14px 16px; border-radius: 14px;
+      border: 1px solid rgba(227,150,130,.45); background: rgba(150,62,45,.16); color: #f3c6b8;
+    }
+    .error.show { display: block; }
+    .submit-btn { width: 100%; min-height: 58px; font-size: 1rem; }
+    .fine-print { margin: 14px 0 0; color: var(--faint); font-size: .88rem; text-align: center; }
+
+    .confirmation { display: none; text-align: center; padding: 8px 0 2px; scroll-margin-top: 96px; }
+    .confirmation.show { display: block; }
+    .confirm-mark {
+      display: grid; place-items: center; width: 74px; height: 74px; margin: 0 auto 22px;
+      border: 1px solid var(--gold); border-radius: 50%; color: var(--gold-2); font-size: 2rem;
+      background: rgba(194,161,92,.1);
+    }
+    .confirmation h3 { margin: 0; font-family: var(--serif); font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 500; line-height: 1; }
+    .confirmation .script { margin: 4px 0 0; color: var(--blush); font-size: 2.2rem; line-height: 1.1; }
+    .code-box {
+      max-width: 420px; margin: 28px auto; padding: 20px;
+      border: 1px dashed rgba(194,161,92,.55); border-radius: 18px; background: rgba(194,161,92,.07);
+    }
+    .code-box small { display: block; color: var(--muted); letter-spacing: .2em; text-transform: uppercase; font-size: .7rem; }
+    .code-box strong { font-family: var(--serif); font-size: 2.4rem; letter-spacing: .14em; color: var(--gold-2); }
+    .confirm-details {
+      max-width: 560px; margin: 0 auto; text-align: left;
+      border-block: 1px solid var(--line-soft);
+    }
+    .confirm-details div {
+      display: flex; justify-content: space-between; gap: 24px; padding: 13px 2px;
+    }
+    .confirm-details div + div { border-top: 1px solid rgba(227,189,169,.1); }
+    .confirm-details dt { color: var(--muted); }
+    .confirm-details dd { margin: 0; font-weight: 500; text-align: right; overflow-wrap: anywhere; }
+    .confirm-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+    .confirm-actions .btn { min-height: 50px; }
+    .copy-status { min-height: 1.6em; margin: 14px 0 0; color: var(--blush); font-size: .94rem; }
+
+    .faq-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(38px, 6vw, 80px); align-items: start; }
+    details { border-top: 1px solid var(--line-soft); }
+    details:last-child { border-bottom: 1px solid var(--line-soft); }
+    summary {
+      display: flex; justify-content: space-between; gap: 22px; align-items: center;
+      min-height: 68px; padding: 14px 2px; cursor: pointer; list-style: none;
+      font-family: var(--serif); font-size: 1.45rem; font-weight: 600;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--gold); font-family: var(--sans); font-weight: 300; font-size: 1.6rem; }
+    details[open] summary::after { content: "−"; }
+    details p { margin: 0; padding: 0 34px 24px 2px; color: var(--muted); }
+
+    footer {
+      padding: 64px 0 calc(96px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      border-top: 1px solid rgba(194,161,92,.18); text-align: center;
+      background: radial-gradient(620px 300px at 50% 0%, rgba(227,189,169,.1), transparent 65%);
+    }
+    footer .foot-logo { font-family: var(--serif); font-size: 3rem; font-weight: 600; line-height: 1; }
+    footer .foot-logo em { color: var(--gold); }
+    footer .foot-script { color: var(--blush); font-family: var(--script); font-size: 2.3rem; line-height: 1.15; }
+    footer p { color: var(--muted); }
+    footer .foot-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; margin-top: 22px; }
+    footer .foot-links a {
+      display: inline-flex; align-items: center; min-height: 44px; color: var(--cream-2);
+      text-decoration: none; letter-spacing: .04em;
+    }
+    footer .foot-links a:hover { color: var(--blush); }
+    footer .small { margin-top: 28px; color: var(--faint); font-size: .88rem; }
+
+    .mobile-bar {
+      position: fixed; left: 14px; right: 14px; z-index: 60;
+      bottom: calc(12px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      display: none; grid-template-columns: 1fr auto; gap: 10px; padding: 10px;
+      border: 1px solid rgba(194,161,92,.4); border-radius: 999px;
+      background: rgba(20,15,13,.92); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 18px 50px rgba(0,0,0,.45);
+      transition: opacity .3s ease, transform .3s ease;
+    }
+    .mobile-bar.hidden { opacity: 0; pointer-events: none; transform: translateY(18px); }
+    .mobile-bar a {
+      display: inline-flex; align-items: center; justify-content: center; min-height: 50px;
+      padding: 0 22px; border-radius: 999px; text-decoration: none; font-weight: 600; letter-spacing: .04em;
+    }
+    .mobile-bar .bar-book { background: linear-gradient(135deg, var(--gold-2), var(--gold)); color: var(--ink); }
+    .mobile-bar .bar-ig { border: 1px solid rgba(227,189,169,.4); color: var(--blush); }
+
+    .reveal { opacity: 1; transform: none; }
+
+    @media (max-width: 1020px) {
+      .services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+      .hero .lead, .hero .claim { margin-inline: auto; }
+      .hero-actions, .hero-meta { justify-content: center; }
+      .emblem-wrap { order: -1; }
+      .emblem { width: min(340px, 84vw); }
+      .booking-grid, .about-grid, .faq-grid { grid-template-columns: 1fr; }
+      .booking-intro { position: static; }
+      .portrait-card { min-height: 480px; max-width: 560px; width: 100%; margin-inline: auto; }
+    }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 32px, var(--max)); }
+      .brand small, .nav-links a:not(.nav-cta) { display: none; }
+      .nav { min-height: 62px; }
+      .hero-grid { padding-top: 42px; }
+      .hero h1 { font-size: clamp(4rem, 19vw, 6rem); }
+      .price-grid { grid-template-columns: 1fr; }
+      .price-card.wide { grid-column: auto; }
+      .nails-price { grid-template-columns: 1fr; }
+      .values { grid-template-columns: 1fr; }
+      .value + .value { border-left: 0; border-top: 1px solid var(--line-soft); }
+      .form-grid { grid-template-columns: 1fr; }
+      .summary { grid-template-columns: repeat(2, 1fr); }
+      .mobile-bar { display: grid; }
+      footer { padding-bottom: calc(118px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
+    }
+    @media (max-width: 520px) {
+      .services { grid-template-columns: 1fr; }
+      .service-card { min-height: 0; }
+      .hero-actions .btn { width: 100%; }
+      .price-row { align-items: flex-start; }
+      .price-pill { min-width: 60px; padding-inline: 10px; }
+      .selected-service { align-items: flex-start; }
+      .confirm-actions .btn { width: 100%; }
+      .mobile-bar .bar-ig { padding-inline: 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="T&T Beauty by Isabel, ir al inicio">
+        <strong>T<em>&amp;</em>T</strong>
+        <small>Beauty · by Isabel</small>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#precios">Precios</a>
+        <a href="#estudio">El estudio</a>
+        <a href="https://www.instagram.com/ttbeauty.studiopadial/" target="_blank" rel="noopener">Instagram</a>
+        <a class="nav-cta" href="#reserva">Reservar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Lashes · Brows · Beauty — Mallorca</p>
+          <h1>T<span class="amp">&amp;</span>T</h1>
+          <p class="byline">Beauty by Isabel</p>
+          <p class="claim">Belleza que <em>se siente</em>,<br>mirada que se nota.</p>
+          <p class="lead">Pestañas, cejas y uñas con acabado de estudio y trato de confianza. Reserva tu momento en un minuto y sal mirándote distinto.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#reserva">Reservar cita <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#precios">Ver precios</a>
+          </div>
+          <div class="hero-meta" aria-label="Información del estudio">
+            <span><i class="dot" aria-hidden="true"></i> Mallorca</span>
+            <span><i class="dot" aria-hidden="true"></i> Pestañas desde 15 €</span>
+            <span><i class="dot" aria-hidden="true"></i> Cejas desde 5 €</span>
+          </div>
+        </div>
+
+        <div class="emblem-wrap" aria-hidden="true">
+          <div class="emblem">
+            <svg class="orbit" viewBox="0 0 200 200">
+              <defs>
+                <path id="orbit-path" d="M100,100 m-84,0 a84,84 0 1,1 168,0 a84,84 0 1,1 -168,0"></path>
+              </defs>
+              <text><textPath href="#orbit-path">Lashes · Brows · Beauty · Mallorca · Lashes · Brows · Beauty ·</textPath></text>
+            </svg>
+            <span class="spark spark-a">✦</span>
+            <span class="spark spark-b">✦</span>
+            <div class="emblem-inner">
+              <svg class="lashes" viewBox="0 0 220 62" fill="none" stroke="#e3bda9" stroke-width="2" stroke-linecap="round">
+                <path d="M18 48 Q110 6 202 48" stroke="#c2a15c"></path>
+                <path d="M38 42 L28 20"></path><path d="M62 34 L56 10"></path>
+                <path d="M88 29 L86 4"></path><path d="M112 28 L114 3"></path>
+                <path d="M136 30 L143 6"></path><path d="M160 35 L172 13"></path>
+                <path d="M182 43 L198 25"></path>
+              </svg>
+              <div class="monogram">T&amp;T</div>
+              <div class="beauty">Beauty</div>
+              <div class="by-isabel">by Isabel</div>
+              <div class="tagline">Belleza que se siente</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>pestañas pelo a pelo</span><b>✦</b><span>cejas con diseño</span><b>✦</b><span>lifting natural</span><b>✦</b><span>uñas cuidadas</span><b>✦</b><span>Mallorca</span><b>✦</b>
+        <span>pestañas pelo a pelo</span><b>✦</b><span>cejas con diseño</span><b>✦</b><span>lifting natural</span><b>✦</b><span>uñas cuidadas</span><b>✦</b><span>Mallorca</span><b>✦</b>
+      </div>
+    </div>
+
+    <section id="servicios">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Servicios</p>
+          <h2>Tu mirada, <em>a tu manera</em></h2>
+          <p>Natural para el día a día o con todo el volumen para que se note. Elige servicio y reserva en el momento.</p>
+        </div>
+
+        <div class="services">
+          <article class="service-card reveal">
+            <span class="service-num">01</span>
+            <svg class="service-icon" viewBox="0 0 96 72" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M8 54 Q48 20 88 54"></path>
+              <path d="M20 47 L12 28"></path><path d="M34 40 L29 18"></path><path d="M48 37 L48 13"></path>
+              <path d="M62 40 L67 18"></path><path d="M76 47 L84 28"></path>
+            </svg>
+            <h3>Pestañas</h3>
+            <p class="script-line">la mirada</p>
+            <p>Extensiones pelo a pelo, diseñadas según tu ojo y tu ritmo de vida: clásicas, volumen 2D/3D o volumen ruso.</p>
+            <div class="service-foot">
+              <span class="from">desde <strong>15 €</strong></span>
+              <button class="text-btn" type="button" data-book-service="pestanas-clasicas">Reservar pestañas <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-num">02</span>
+            <svg class="service-icon" viewBox="0 0 96 72" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M8 48 Q34 18 88 30"></path>
+              <path d="M18 43 Q42 22 82 31"></path>
+              <path d="M28 38 L24 27"></path><path d="M42 33 L40 21"></path><path d="M57 31 L58 19"></path><path d="M71 31 L75 21"></path>
+            </svg>
+            <h3>Cejas</h3>
+            <p class="script-line">el marco</p>
+            <p>Diseño a medida, henna y laminación para unas cejas con forma, densidad y ese efecto peinado que dura semanas.</p>
+            <div class="service-foot">
+              <span class="from">desde <strong>5 €</strong></span>
+              <button class="text-btn" type="button" data-book-service="cejas-diseno">Reservar cejas <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-num">03</span>
+            <svg class="service-icon" viewBox="0 0 96 72" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M6 38 Q48 4 90 38 Q48 68 6 38Z"></path>
+              <circle cx="48" cy="38" r="13"></circle><circle cx="48" cy="38" r="4" fill="currentColor"></circle>
+              <path d="M25 25 L19 13"></path><path d="M42 19 L40 6"></path><path d="M58 19 L61 6"></path><path d="M73 26 L80 15"></path>
+            </svg>
+            <h3>Lifting</h3>
+            <p class="script-line">tu pestaña, elevada</p>
+            <p>Si prefieres tu pestaña natural, el lifting la eleva y la curva desde la raíz. Despierta con la mirada abierta, sin rímel.</p>
+            <div class="service-foot">
+              <span class="from">desde <strong>20 €</strong></span>
+              <button class="text-btn" type="button" data-book-service="lifting">Reservar lifting <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-num">04</span>
+            <svg class="service-icon" viewBox="0 0 96 72" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M39 8h18v14H39z"></path><path d="M43 22h10v8H43z"></path>
+              <path d="M30 38c0-5 5-8 18-8s18 3 18 8v18c0 7-7 10-18 10S30 63 30 56z"></path>
+              <path d="M39 47c3 3 15 3 18 0"></path>
+            </svg>
+            <h3>Uñas</h3>
+            <p class="script-line">el detalle</p>
+            <p>Manicura cuidada y acabados limpios, del nude más elegante al diseño que traigas en mente. Cuéntanos tu idea.</p>
+            <div class="service-foot">
+              <span class="from">precio <strong>a consultar</strong></span>
+              <button class="text-btn" type="button" data-book-service="unas">Reservar uñas <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="prices-section" id="precios">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Carta de precios</p>
+          <h2>Precios claros, <em>sin sorpresas</em></h2>
+          <p>Toca un servicio para llevarlo directamente a la reserva.</p>
+        </div>
+
+        <div class="price-grid">
+          <article class="price-card reveal">
+            <div class="price-title"><h3>Pestañas</h3></div>
+            <ul class="price-list">
+              <li><button class="price-row" type="button" data-book-service="pestanas-clasicas"><span class="price-name">Clásicas</span><span class="leader"></span><span class="price-pill">25 €</span></button></li>
+              <li><button class="price-row" type="button" data-book-service="pestanas-volumen-2d3d"><span class="price-name">Volumen 2D / 3D</span><span class="leader"></span><span class="price-pill">30 €</span></button></li>
+              <li><button class="price-row" type="button" data-book-service="pestanas-volumen-ruso"><span class="price-name">Volumen ruso</span><span class="leader"></span><span class="price-pill">35 €</span></button></li>
+              <li><button class="price-row" type="button" data-book-service="pestanas-relleno-2"><span class="price-name">Relleno 2 semanas</span><span class="leader"></span><span class="price-pill">15 €</span></button></li>
+              <li><button class="price-row" type="button" data-book-service="pestanas-relleno-3"><span class="price-name">Relleno 3 semanas</span><span class="leader"></span><span class="price-pill">17 €</span></button></li>
+            </ul>
+          </article>
+
+          <article class="price-card reveal">
+            <div class="price-title"><h3>Cejas</h3></div>
+            <ul class="price-list">
+              <li><button class="price-row" type="button" data-book-service="cejas-diseno"><span class="price-name">Diseño y depilación</span><span class="leader"></span><span class="price-pill">15 €</span></button></li>
+              <li><button class="price-row" type="button" data-book-service="cejas-henna"><span class="price-name">Henna</span><span class="leader"></span><span class="price-pill">5 €</span></button></li>
+              <li><button class="price-row" type="button" data-book-service="cejas-laminacion"><span class="price-name">Laminación de cejas</span><span class="leader"></span><span class="price-pill">20 €</span></button></li>
+              <li><button class="price-row" type="button" data-book-service="cejas-laminacion-tinte"><span class="price-name">Laminación de cejas + tinte</span><span class="leader"></span><span class="price-pill">25 €</span></button></li>
+            </ul>
+            <p class="price-note">¿No sabes qué te conviene? Escríbenos por Instagram y te asesoramos según tu ceja.</p>
+          </article>
+
+          <article class="price-card reveal">
+            <div class="price-title"><h3>Lifting de pestañas</h3></div>
+            <ul class="price-list">
+              <li><button class="price-row" type="button" data-book-service="lifting"><span class="price-name">Lifting de pestañas</span><span class="leader"></span><span class="price-pill">20 €</span></button></li>
+              <li><button class="price-row" type="button" data-book-service="lifting-tinte"><span class="price-name">Tinte</span><span class="leader"></span><span class="price-pill">22 €</span></button></li>
+            </ul>
+          </article>
+
+          <article class="price-card reveal">
+            <div class="price-title"><h3>Uñas</h3></div>
+            <div class="nails-price">
+              <p>El precio depende del largo, el acabado y el diseño. Cuéntanos tu idea al reservar y te lo confirmamos antes de la cita.</p>
+              <button class="consult" type="button" data-book-service="unas">Consultar precio</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="estudio">
+      <div class="wrap about-grid">
+        <div class="portrait-card reveal" aria-hidden="true">
+          <div>
+            <div class="initial">Isa</div>
+            <div class="isa-name">Isabel</div>
+            <div class="isa-role">Estilista · T&amp;T Beauty</div>
+            <div class="rule"><span></span></div>
+            <div class="script" style="color:var(--blush);font-size:2.2rem;line-height:1.1;">belleza que se siente</div>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="eyebrow">El estudio</p>
+          <h2>Una comunidad <em>hermosa</em></h2>
+          <div class="rule"><span></span></div>
+          <p class="big-line">Detrás de T&amp;T Beauty estoy yo, Isabel.</p>
+          <p>Me formé como estilista y monté este rincón en Mallorca para cuidar miradas y manos con calma, sin prisas y con mucho detalle. Cada servicio se adapta a ti: a tu ojo, a tu ceja, a tu estilo y a cómo vives tu día a día.</p>
+          <p>Como digo siempre en el perfil: somos una comunidad hermosa. Aquí vienes a ponerte guapa, pero también a desconectar un rato.</p>
+
+          <div class="values">
+            <div class="value"><span class="mark">◆</span><strong>Resultados</strong><span>que realzan tu belleza</span></div>
+            <div class="value"><span class="mark">♡</span><strong>Calidad</strong><span>y profesionalidad</span></div>
+            <div class="value"><span class="mark">✦</span><strong>Cuida de ti</strong><span>tu momento, sin prisas</span></div>
+          </div>
+
+          <a class="ig-link" href="https://www.instagram.com/ttbeauty.studiopadial/" target="_blank" rel="noopener">
+            <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"></circle>
+            </svg>
+            Ver trabajos en Instagram · @ttbeauty.studiopadial
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-section" id="reserva">
+      <div class="wrap booking-grid">
+        <div class="booking-intro reveal">
+          <p class="eyebrow">Reserva</p>
+          <h2>Reserva tu <em>momento</em></h2>
+          <p>Elige servicio, día y hora. Al terminar tendrás un resumen con tu código para guardarlo o enviarlo por Instagram.</p>
+          <div class="demo-note">
+            <strong>Demostración de reserva.</strong><br>
+            Esta página sirve para probar cómo quedaría la reserva online. La cita no se envía todavía al estudio; para confirmar de verdad, manda el resumen por Instagram.
+          </div>
+          <a class="ig-link" href="https://www.instagram.com/ttbeauty.studiopadial/" target="_blank" rel="noopener">
+            <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"></circle>
+            </svg>
+            @ttbeauty.studiopadial
+          </a>
+        </div>
+
+        <div class="booking-card reveal">
+          <form id="booking-form" novalidate>
+            <div class="step">
+              <div class="step-head">
+                <span class="num">1</span>
+                <div><h3>Elige tu servicio</h3><p>Precios de la carta del estudio.</p></div>
+              </div>
+              <label class="field-label" for="service-select">Servicio</label>
+              <select id="service-select" name="service" required>
+                <optgroup label="Pestañas">
+                  <option value="pestanas-clasicas">Clásicas — 25 €</option>
+                  <option value="pestanas-volumen-2d3d">Volumen 2D / 3D — 30 €</option>
+                  <option value="pestanas-volumen-ruso" selected>Volumen ruso — 35 €</option>
+                  <option value="pestanas-relleno-2">Relleno 2 semanas — 15 €</option>
+                  <option value="pestanas-relleno-3">Relleno 3 semanas — 17 €</option>
+                </optgroup>
+                <optgroup label="Cejas">
+                  <option value="cejas-diseno">Diseño y depilación — 15 €</option>
+                  <option value="cejas-henna">Henna — 5 €</option>
+                  <option value="cejas-laminacion">Laminación de cejas — 20 €</option>
+                  <option value="cejas-laminacion-tinte">Laminación de cejas + tinte — 25 €</option>
+                </optgroup>
+                <optgroup label="Lifting">
+                  <option value="lifting">Lifting de pestañas — 20 €</option>
+                  <option value="lifting-tinte">Lifting · Tinte — 22 €</option>
+                </optgroup>
+                <optgroup label="Uñas">
+                  <option value="unas">Uñas — consultar precio</option>
+                </optgroup>
+              </select>
+              <div class="selected-service" aria-live="polite">
+                <div><small>Has elegido</small><strong id="selected-name">Volumen ruso</strong></div>
+                <span class="amount" id="selected-price">35 €</span>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="step-head">
+                <span class="num">2</span>
+                <div><h3>Elige el día</h3><p>Próximos 14 días. Los domingos descansamos.</p></div>
+              </div>
+              <div class="chips" id="date-chips" role="group" aria-label="Día de la cita"></div>
+            </div>
+
+            <div class="step">
+              <div class="step-head">
+                <span class="num">3</span>
+                <div><h3>Elige la hora</h3><p id="time-help">Huecos de demostración para el día elegido.</p></div>
+              </div>
+              <div class="chips" id="time-chips" role="group" aria-label="Hora de la cita"></div>
+            </div>
+
+            <div class="step">
+              <div class="step-head">
+                <span class="num">4</span>
+                <div><h3>Tus datos</h3><p>Para ponerle nombre a la cita.</p></div>
+              </div>
+              <div class="form-grid">
+                <div>
+                  <label class="field-label" for="name-input">Nombre</label>
+                  <input id="name-input" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required>
+                </div>
+                <div>
+                  <label class="field-label" for="phone-input">Teléfono</label>
+                  <input id="phone-input" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="600 000 000" required>
+                </div>
+                <div class="full">
+                  <label class="field-label" for="note-input">Nota para Isabel <span style="color:var(--faint);font-weight:300;">(opcional)</span></label>
+                  <textarea id="note-input" name="note" placeholder="Ej.: primera vez con volumen, ojos sensibles, diseño de uñas que quiero…"></textarea>
+                </div>
+              </div>
+            </div>
+
+            <div class="summary" aria-live="polite">
+              <div><small>Servicio</small><strong id="summary-service">Volumen ruso</strong></div>
+              <div><small>Día</small><strong id="summary-date">—</strong></div>
+              <div><small>Hora</small><strong id="summary-time">Elige hora</strong></div>
+              <div><small>Precio</small><strong id="summary-price">35 €</strong></div>
+            </div>
+
+            <p class="error" id="form-error" role="alert"></p>
+            <button class="btn btn-gold submit-btn" type="submit">Confirmar reserva de prueba</button>
+            <p class="fine-print">Sin registro y sin pago online. Al confirmar verás tu código y podrás copiar el resumen.</p>
+          </form>
+
+          <div class="confirmation" id="confirmation" tabindex="-1" aria-live="polite">
+            <div class="confirm-mark" aria-hidden="true">✓</div>
+            <h3>Tu momento está apartado</h3>
+            <p class="script">te esperamos, guapa</p>
+            <div class="code-box">
+              <small>Código de la cita</small>
+              <strong id="confirm-code">TT-0000</strong>
+            </div>
+            <dl class="confirm-details">
+              <div><dt>Nombre</dt><dd id="confirm-name">—</dd></div>
+              <div><dt>Servicio</dt><dd id="confirm-service">—</dd></div>
+              <div><dt>Día</dt><dd id="confirm-date">—</dd></div>
+              <div><dt>Hora</dt><dd id="confirm-time">—</dd></div>
+              <div><dt>Precio</dt><dd id="confirm-price">—</dd></div>
+              <div id="confirm-note-row" hidden><dt>Nota</dt><dd id="confirm-note">—</dd></div>
+            </dl>
+            <p style="color:var(--muted);max-width:34rem;margin:24px auto 0;">Recuerda: es una demostración. Copia el resumen y envíalo por Instagram para que Isabel te confirme la cita de verdad.</p>
+            <div class="confirm-actions">
+              <button class="btn btn-gold" type="button" id="copy-summary">Copiar resumen</button>
+              <a class="btn btn-ghost" href="https://www.instagram.com/ttbeauty.studiopadial/" target="_blank" rel="noopener">Enviar por Instagram</a>
+              <button class="btn btn-ghost" type="button" id="download-summary">Guardar confirmación</button>
+              <button class="btn btn-ghost" type="button" id="new-booking">Hacer otra reserva</button>
+            </div>
+            <p class="copy-status" id="copy-status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="preguntas">
+      <div class="wrap faq-grid">
+        <div class="reveal">
+          <p class="eyebrow">Antes de venir</p>
+          <h2>Preguntas <em>de siempre</em></h2>
+          <p style="color:var(--muted);font-size:1.05rem;">Lo básico para que tu cita salga perfecta. Si te queda alguna duda, escríbenos por Instagram y te respondemos.</p>
+        </div>
+        <div class="reveal">
+          <details>
+            <summary>¿Cómo tengo que venir a la cita?</summary>
+            <p>Ven sin maquillaje en ojos y cejas, y sin rímel. Así el producto agarra mejor y el acabado queda más limpio. Si llevas lentillas, mejor quitártelas durante el servicio de pestañas.</p>
+          </details>
+          <details>
+            <summary>¿Cada cuánto toca el relleno?</summary>
+            <p>Lo habitual es venir a las 2 o 3 semanas, según cómo te crezca la pestaña natural y cómo las cuides. En la carta tienes el relleno de 2 semanas por 15 € y el de 3 semanas por 17 €.</p>
+          </details>
+          <details>
+            <summary>¿Lifting o extensiones?</summary>
+            <p>Si te gusta tu pestaña y quieres verte despierta sin rímel, el lifting es para ti. Si buscas más densidad y efecto maquillaje, mejor extensiones: clásicas para un acabado natural o volumen si quieres que se note.</p>
+          </details>
+          <details>
+            <summary>¿Y si tengo la piel o los ojos sensibles?</summary>
+            <p>Cuéntanoslo al reservar, en la nota para Isabel. Valoramos tu caso antes de empezar y, si hace falta, hacemos primero una pequeña prueba.</p>
+          </details>
+          <details>
+            <summary>¿Cuánto cuestan las uñas?</summary>
+            <p>Depende del largo, el acabado y el diseño que quieras. Mándanos tu idea por Instagram o déjala escrita en la nota de la reserva y te confirmamos el precio antes de la cita.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-logo">T<em>&amp;</em>T</div>
+      <div class="foot-script">Beauty by Isabel</div>
+      <p>Belleza que se siente.<br>Mallorca · Lashes · Brows · Beauty</p>
+      <nav class="foot-links" aria-label="Enlaces del pie de página">
+        <a href="#servicios">Servicios</a>
+        <a href="#precios">Precios</a>
+        <a href="#reserva">Reservar</a>
+        <a href="https://www.instagram.com/ttbeauty.studiopadial/" target="_blank" rel="noopener">@ttbeauty.studiopadial</a>
+      </nav>
+      <p class="small">T&amp;T Beauty Padial · by Isabel</p>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" id="mobile-bar">
+    <a class="bar-book" href="#reserva">Reservar cita</a>
+    <a class="bar-ig" href="https://www.instagram.com/ttbeauty.studiopadial/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var SERVICES = {
+        "pestanas-clasicas": { name: "Pestañas clásicas", short: "Clásicas", price: 25 },
+        "pestanas-volumen-2d3d": { name: "Volumen 2D / 3D", short: "Volumen 2D / 3D", price: 30 },
+        "pestanas-volumen-ruso": { name: "Volumen ruso", short: "Volumen ruso", price: 35 },
+        "pestanas-relleno-2": { name: "Relleno 2 semanas", short: "Relleno 2 semanas", price: 15 },
+        "pestanas-relleno-3": { name: "Relleno 3 semanas", short: "Relleno 3 semanas", price: 17 },
+        "cejas-diseno": { name: "Cejas · Diseño y depilación", short: "Diseño y depilación", price: 15 },
+        "cejas-henna": { name: "Cejas · Henna", short: "Henna", price: 5 },
+        "cejas-laminacion": { name: "Laminación de cejas", short: "Laminación de cejas", price: 20 },
+        "cejas-laminacion-tinte": { name: "Laminación de cejas + tinte", short: "Laminación + tinte", price: 25 },
+        "lifting": { name: "Lifting de pestañas", short: "Lifting de pestañas", price: 20 },
+        "lifting-tinte": { name: "Lifting · Tinte", short: "Tinte", price: 22 },
+        "unas": { name: "Uñas", short: "Uñas", price: null }
+      };
+      var SLOTS = ["10:00", "11:30", "13:00", "16:00", "17:30", "19:00"];
+
+      var form = document.getElementById("booking-form");
+      var serviceSelect = document.getElementById("service-select");
+      var dateChips = document.getElementById("date-chips");
+      var timeChips = document.getElementById("time-chips");
+      var nameInput = document.getElementById("name-input");
+      var phoneInput = document.getElementById("phone-input");
+      var noteInput = document.getElementById("note-input");
+      var errorBox = document.getElementById("form-error");
+      var confirmation = document.getElementById("confirmation");
+      var copyStatus = document.getElementById("copy-status");
+
+      var selectedDate = "";
+      var selectedTime = "";
+      var lastBooking = null;
+
+      function priceLabel(service) {
+        return service.price === null ? "Consultar" : service.price + " €";
+      }
+      function currentService() {
+        return SERVICES[serviceSelect.value] || SERVICES["pestanas-volumen-ruso"];
+      }
+      function pad(n) { return String(n).padStart(2, "0"); }
+      function dateKey(d) {
+        return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+      }
+      function longDate(key) {
+        var d = new Date(key + "T00:00:00");
+        var s = d.toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long" });
+        return s.charAt(0).toUpperCase() + s.slice(1);
+      }
+      function shortDate(key) {
+        var d = new Date(key + "T00:00:00");
+        var s = d.toLocaleDateString("es-ES", { weekday: "short", day: "numeric", month: "short" }).replace(/\./g, "");
+        return s.charAt(0).toUpperCase() + s.slice(1);
+      }
+
+      function buildDays() {
+        var today = new Date();
+        var firstAvailable = "";
+        dateChips.innerHTML = "";
+        for (var i = 0; i < 14; i++) {
+          (function (offset) {
+            var d = new Date(today.getFullYear(), today.getMonth(), today.getDate() + offset);
+            var key = dateKey(d);
+            var sunday = d.getDay() === 0;
+            if (!sunday && !firstAvailable) firstAvailable = key;
+            var btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "chip date-chip";
+            btn.dataset.date = key;
+            btn.disabled = sunday;
+            btn.setAttribute("aria-pressed", "false");
+            btn.setAttribute("aria-label", sunday ? longDate(key) + ", cerrado" : "Reservar el " + longDate(key));
+            var weekday = d.toLocaleDateString("es-ES", { weekday: "short" }).replace(".", "");
+            var month = d.toLocaleDateString("es-ES", { month: "short" }).replace(".", "");
+            btn.innerHTML = "<small>" + weekday + "</small><strong>" + d.getDate() + "</strong><span>" + month + (sunday ? " · cerrado" : "") + "</span>";
+            btn.addEventListener("click", function () {
+              selectedDate = key;
+              selectedTime = "";
+              renderDates();
+              renderTimes();
+              updateSummary();
+              clearError();
+            });
+            dateChips.appendChild(btn);
+          })(i);
+        }
+        if (!selectedDate) selectedDate = firstAvailable;
+        renderDates();
+      }
+
+      function renderDates() {
+        var buttons = dateChips.querySelectorAll(".date-chip");
+        buttons.forEach(function (btn) {
+          btn.setAttribute("aria-pressed", btn.dataset.date === selectedDate ? "true" : "false");
+        });
+      }
+
+      function isTaken(key, slot) {
+        var seed = 0;
+        var text = key + slot;
+        for (var i = 0; i < text.length; i++) seed = (seed * 31 + text.charCodeAt(i)) % 997;
+        return seed % 4 === 0;
+      }
+      function isPast(key, slot) {
+        var now = new Date();
+        if (key !== dateKey(now)) return false;
+        var parts = slot.split(":");
+        var slotDate = new Date(now.getFullYear(), now.getMonth(), now.getDate(), Number(parts[0]), Number(parts[1]));
+        return slotDate.getTime() <= now.getTime() + 60 * 60 * 1000;
+      }
+
+      function renderTimes() {
+        timeChips.innerHTML = "";
+        document.getElementById("time-help").textContent = selectedDate
+          ? "Huecos de demostración para el " + longDate(selectedDate).toLowerCase() + "."
+          : "Elige primero el día.";
+        SLOTS.forEach(function (slot) {
+          var taken = isTaken(selectedDate, slot);
+          var past = isPast(selectedDate, slot);
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "chip";
+          btn.textContent = slot;
+          btn.disabled = taken || past;
+          btn.setAttribute("aria-pressed", selectedTime === slot ? "true" : "false");
+          btn.setAttribute("aria-label", taken ? slot + ", ocupada" : past ? slot + ", hora pasada" : "Reservar a las " + slot);
+          btn.addEventListener("click", function () {
+            selectedTime = slot;
+            renderTimes();
+            updateSummary();
+            clearError();
+          });
+          timeChips.appendChild(btn);
+        });
+      }
+
+      function updateSummary() {
+        var service = currentService();
+        document.getElementById("selected-name").textContent = service.name;
+        document.getElementById("selected-price").textContent = priceLabel(service);
+        document.getElementById("summary-service").textContent = service.short;
+        document.getElementById("summary-date").textContent = selectedDate ? shortDate(selectedDate) : "—";
+        document.getElementById("summary-time").textContent = selectedTime || "Elige hora";
+        document.getElementById("summary-price").textContent = priceLabel(service);
+      }
+
+      function showError(message) {
+        errorBox.textContent = message;
+        errorBox.classList.add("show");
+      }
+      function clearError() {
+        errorBox.textContent = "";
+        errorBox.classList.remove("show");
+      }
+
+      function chooseService(id, scroll) {
+        if (!SERVICES[id]) return;
+        serviceSelect.value = id;
+        updateSummary();
+        clearError();
+        if (scroll) {
+          document.getElementById("reserva").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }
+
+      serviceSelect.addEventListener("change", function () {
+        updateSummary();
+        clearError();
+      });
+
+      document.querySelectorAll("[data-book-service]").forEach(function (el) {
+        el.addEventListener("click", function () {
+          chooseService(el.getAttribute("data-book-service"), true);
+        });
+      });
+
+      function makeCode() {
+        var chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+        var code = "";
+        for (var i = 0; i < 4; i++) code += chars[Math.floor(Math.random() * chars.length)];
+        return "TT-" + code;
+      }
+
+      function bookingText(b) {
+        var lines = [
+          "Hola Isabel, quiero reservar una cita en T&T Beauty.",
+          "",
+          "Nombre: " + b.name,
+          "Teléfono: " + b.phone,
+          "Servicio: " + b.serviceName + " (" + b.price + ")",
+          "Día: " + b.dateLabel,
+          "Hora: " + b.time,
+          "Código: " + b.code
+        ];
+        if (b.note) lines.push("Nota: " + b.note);
+        lines.push("", "¿Me confirmas si ese hueco sigue libre? Gracias.");
+        return lines.join("\n");
+      }
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var service = currentService();
+        var name = nameInput.value.trim();
+        var phone = phoneInput.value.trim();
+        var digits = phone.replace(/\D/g, "");
+
+        if (!selectedDate) { showError("Elige un día para tu cita."); return; }
+        if (!selectedTime) { showError("Elige una hora para tu cita."); timeChips.scrollIntoView({ behavior: "smooth", block: "center" }); return; }
+        if (name.length < 2) { showError("Escribe tu nombre para poder apuntarte."); nameInput.focus(); return; }
+        if (digits.length < 9 || digits.length > 15) { showError("Escribe un teléfono válido, por si hay que avisarte."); phoneInput.focus(); return; }
+
+        clearError();
+        lastBooking = {
+          code: makeCode(),
+          name: name,
+          phone: phone,
+          serviceName: service.name,
+          price: priceLabel(service),
+          dateLabel: longDate(selectedDate),
+          time: selectedTime,
+          note: noteInput.value.trim()
+        };
+
+        document.getElementById("confirm-code").textContent = lastBooking.code;
+        document.getElementById("confirm-name").textContent = lastBooking.name;
+        document.getElementById("confirm-service").textContent = lastBooking.serviceName;
+        document.getElementById("confirm-date").textContent = lastBooking.dateLabel;
+        document.getElementById("confirm-time").textContent = lastBooking.time;
+        document.getElementById("confirm-price").textContent = lastBooking.price;
+        document.getElementById("confirm-note").textContent = lastBooking.note;
+        document.getElementById("confirm-note-row").hidden = !lastBooking.note;
+        copyStatus.textContent = "";
+
+        form.hidden = true;
+        confirmation.classList.add("show");
+        confirmation.focus({ preventScroll: true });
+        window.setTimeout(function () {
+          var top = confirmation.getBoundingClientRect().top + window.pageYOffset - 96;
+          window.scrollTo({ top: Math.max(top, 0), behavior: "instant" });
+        }, 60);
+      });
+
+      document.getElementById("copy-summary").addEventListener("click", function () {
+        if (!lastBooking) return;
+        var text = bookingText(lastBooking);
+        function done() { copyStatus.textContent = "Resumen copiado. Pégalo en el mensaje de Instagram y listo."; }
+        function fallback() {
+          var area = document.createElement("textarea");
+          area.value = text;
+          area.setAttribute("readonly", "");
+          area.style.position = "fixed";
+          area.style.opacity = "0";
+          document.body.appendChild(area);
+          area.select();
+          try { document.execCommand("copy"); done(); }
+          catch (e) { copyStatus.textContent = "No se pudo copiar automáticamente. Haz una captura de la confirmación."; }
+          document.body.removeChild(area);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(fallback);
+        } else {
+          fallback();
+        }
+      });
+
+      document.getElementById("download-summary").addEventListener("click", function () {
+        if (!lastBooking) return;
+        var blob = new Blob([bookingText(lastBooking) + "\n"], { type: "text/plain;charset=utf-8" });
+        var url = URL.createObjectURL(blob);
+        var link = document.createElement("a");
+        link.href = url;
+        link.download = "reserva-tt-beauty-" + lastBooking.code.toLowerCase() + ".txt";
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        window.setTimeout(function () { URL.revokeObjectURL(url); }, 500);
+        copyStatus.textContent = "Confirmación guardada en tu dispositivo.";
+      });
+
+      document.getElementById("new-booking").addEventListener("click", function () {
+        confirmation.classList.remove("show");
+        form.hidden = false;
+        selectedTime = "";
+        noteInput.value = "";
+        renderTimes();
+        updateSummary();
+        clearError();
+        document.getElementById("reserva").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+
+      var revealItems = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window) {
+        var revealObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealItems.forEach(function (item) { revealObserver.observe(item); });
+      } else {
+        revealItems.forEach(function (item) { item.classList.add("visible"); });
+      }
+
+      var mobileBar = document.getElementById("mobile-bar");
+      var bookingSection = document.getElementById("reserva");
+      if ("IntersectionObserver" in window && mobileBar && bookingSection) {
+        var barObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            mobileBar.classList.toggle("hidden", entry.isIntersecting);
+          });
+        }, { threshold: 0.01 });
+        barObserver.observe(bookingSection);
+      }
+
+      buildDays();
+      renderTimes();
+      updateSummary();
+    })();
+  </script>
+</body>
+</html>
